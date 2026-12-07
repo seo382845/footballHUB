@@ -1,0 +1,338 @@
+/* 홈페이지 기본 설정 */
+html {
+    background-color: #eef3ec;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0 30px 24px;
+    background-color: white;
+    color: #222222;
+    font-family: Arial, "맑은 고딕", sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    border: 0;
+}
+
+/* 홈페이지 제목과 메뉴 */
+h1 {
+    margin: 0 -30px;
+    padding: 22px 30px;
+    background-color: #32643b;
+    color: white;
+    font-size: 32px;
+}
+
+.menu {
+    margin: 0 -30px 22px;
+    padding: 12px 22px;
+    background-color: #e4eee1;
+    color: #a1b49d;
+    border-bottom: 1px solid #c4d4bf;
+}
+
+.menu a {
+    display: inline-block;
+    padding: 4px 9px;
+    color: #264b2c;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.menu a:hover,
+.menu a[aria-current="page"] {
+    background-color: #32643b;
+    color: white;
+}
+
+/* 본문과 제목 */
+h2 {
+    margin-top: 24px;
+    padding-bottom: 6px;
+    color: #32643b;
+    font-size: 25px;
+    border-bottom: 2px solid #7c9b75;
+}
+
+h3 {
+    margin-top: 26px;
+    margin-bottom: 10px;
+    padding: 6px 10px;
+    font-size: 18px;
+    background-color: #edf3e9;
+    border-left: 4px solid #527c48;
+}
+
+h4 {
+    color: #32643b;
+    font-size: 16px;
+}
+
+p {
+    margin: 12px 0;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #d0dbcd;
+    margin: 24px 0;
+}
+
+.menu + hr {
+    display: none;
+}
+
+a, a:visited {
+    color: #32643b;
+}
+
+a:hover {
+    color: #214b2b;
+    text-decoration: underline;
+}
+
+ul {
+    padding-left: 26px;
+}
+
+li {
+    margin: 5px 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #c4d4bf;
+}
+
+/* 경기 일정, 순위, 선수 기록 등 표 디자인 */
+table {
+    width: 100%;
+    margin: 12px 0 20px;
+    border-collapse: collapse;
+    background-color: white;
+    border: 1px solid #c4d4bf;
+}
+
+th, td {
+    padding: 10px 12px;
+    border: 1px solid #c4d4bf;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+th {
+    background-color: #e4eee1;
+    color: #264b2c;
+}
+
+tr:nth-child(even) td {
+    background-color: #f6f8f4;
+}
+
+input[type="checkbox"] {
+    accent-color: #32643b;
+}
+
+/* 전술 분석 페이지의 축구장 */
+.pitch {
+    position: relative;
+    width: 360px;
+    max-width: 100%;
+    aspect-ratio: 3 / 4;
+    box-sizing: border-box;
+    margin: 20px auto;
+    background-color: #54834b;
+    border: 3px solid #32643b;
+    overflow: hidden;
+}
+
+.pitch::before {
+    content: "";
+    position: absolute;
+    top: 3%;
+    bottom: 3%;
+    left: 4%;
+    right: 4%;
+    border: 2px solid white;
+}
+
+.center-line {
+    position: absolute;
+    top: 50%;
+    left: 4%;
+    width: 92%;
+    border-top: 2px solid white;
+}
+
+.center-circle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 24%;
+    aspect-ratio: 1 / 1;
+    border: 2px solid white;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.penalty {
+    position: absolute;
+    left: 22%;
+    width: 56%;
+    height: 15%;
+    box-sizing: border-box;
+    border: 2px solid white;
+}
+
+.penalty.top {
+    top: 3%;
+}
+
+.penalty.bottom {
+    bottom: 3%;
+}
+
+.player {
+    position: absolute;
+    width: 34px;
+    height: 34px;
+    line-height: 34px;
+    text-align: center;
+    background-color: white;
+    color: #264b2c;
+    border: 1px solid #32643b;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: bold;
+    transform: translate(-50%, -50%);
+}
+
+/* 화면이 좁을 때 여백과 표 크기 조절 */
+@media (max-width: 700px) {
+    body {
+        margin: 0;
+        padding: 0 15px 20px;
+        border: 0;
+    }
+
+    h1 {
+        margin: 0 -15px;
+        padding: 16px 15px;
+    }
+
+    .menu {
+        margin: 0 -15px 20px;
+        padding: 8px 10px;
+    }
+
+    .menu a {
+        padding: 4px 5px;
+    }
+
+    th, td {
+        padding: 7px 5px;
+        font-size: 13px;
+    }
+}
+
+/* JavaScript controls */
+button, select, input:not([type="checkbox"]) {
+    font: inherit;
+    padding: 6px 9px;
+    border: 1px solid #c4d4bf;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+button { background-color: #32643b; color: white; cursor: pointer; }
+button:hover { background-color: #214b2b; }
+
+/* 팀 로고와 선수 사진 */
+.team-name { display: inline-flex; align-items: center; gap: 7px; vertical-align: middle; }
+.team-logo { width: 34px; height: 34px; object-fit: contain; border: 0; }
+h3 .team-logo { width: 42px; height: 42px; }
+.player-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 15px 0; }
+.player-card { display: flex; flex-direction: column; align-items: center; padding: 16px; border: 1px solid #c4d4bf; text-align: center; background: white; }
+.player-card h3 { width: 100%; box-sizing: border-box; margin-top: 0; }
+.player-photo { width: 230px; height: 230px; object-fit: contain; border: 0; margin-bottom: 10px; }
+.mom-photo { width: 90px; vertical-align: middle; border: 0; }
+@media (max-width: 700px) {
+    .team-logo { width: 24px; height: 24px; }
+    .player-grid { grid-template-columns: 1fr; }
+    .player-photo { width: 180px; height: 180px; }
+}
+
+/* 5차 개선: 전체 화면 레이아웃과 인터랙션 */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; background: #f2f5f0; }
+body { padding: 0; background: #f2f5f0; display: flex; flex-direction: column; }
+a, a:visited, a:hover { text-decoration: none; }
+a { transition: color .2s, background-color .2s, box-shadow .2s; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #759b64; outline-offset: 3px; }
+.site-header { background: #285735; position: sticky; top: 0; z-index: 10; box-shadow: 0 2px 8px #243b2520; }
+.site-header h1 { margin: 0; padding: 20px 3%; background: none; letter-spacing: -.8px; }
+.site-header h1 a, .site-header h1 a:visited { color: white; }
+.menu { display: flex; flex-wrap: wrap; gap: 5px; margin: 0; padding: 8px 3%; background: #fff; border-bottom: 1px solid #d7e2d3; }
+.menu a { padding: 8px 15px; border-radius: 5px; }
+.menu a:last-child { margin-left: auto; }
+main { flex: 1; width: 100%; padding: 22px 3% 32px; animation: appear .32s ease-out; }
+@keyframes appear { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+h2 { margin: 0 0 15px; padding-bottom: 12px; border-color: #32643b; }
+h3 { margin: 0 0 14px; background: none; padding: 0 0 8px 10px; border-left: 4px solid #527c48; border-bottom: 1px solid #e0e8dc; }
+.content-section { background: white; border: 1px solid #dbe4d7; border-radius: 10px; padding: 20px; margin: 16px 0; box-shadow: 0 2px 6px #243b2508; }
+.content-section h3:not(:first-child) { margin-top: 16px; }
+.quick-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.quick-links a, td a { display: inline-block; background: #edf3e9; border-radius: 5px; padding: 4px 10px; font-weight: 600; }
+.quick-links a:hover, td a:hover { background: #32643b; color: white; }
+.table-wrap { overflow-x: auto; border: 1px solid #dbe4d7; border-radius: 7px; margin: 12px 0 20px; }
+table { margin: 0; border: 0; min-width: 320px; }
+th, td { border: 0; border-bottom: 1px solid #e0e8dc; padding: 13px 15px; }
+th { background: #e5eee1; }
+tr:last-child td { border-bottom: 0; }
+td { transition: background-color .2s; }
+tr:hover td { background-color: #e9f1e5; }
+[hidden] { display: none !important; }
+button, select, input:not([type="checkbox"]) { border-radius: 6px; padding: 9px 13px; transition: background-color .2s, transform .2s, border-color .2s; }
+button { border: 1px solid #32643b; font-weight: bold; }
+button:hover { transform: translateY(-2px); }
+button:active { transform: translateY(1px); }
+button[aria-pressed="false"] { background: white; color: #32643b; }
+button[aria-pressed="false"]:hover { background: #e5eee1; }
+input:not([type="checkbox"]):focus, select:focus { border-color: #32643b; }
+input[type="checkbox"] { cursor: pointer; }
+.player-card { border-radius: 10px; overflow: hidden; transition: transform .22s, box-shadow .22s; }
+.player-card:hover { transform: translateY(-4px); box-shadow: 0 7px 18px #243b251c; }
+.player-photo { transition: transform .25s; }
+.player-card:hover .player-photo { transform: scale(1.035); }
+.team-logo { transition: transform .2s; }
+.team-name:hover .team-logo { transform: scale(1.12); }
+.pitch { border-radius: 8px; background: repeating-linear-gradient(0deg,#54834b 0%,#54834b 12.5%,#608d56 12.5%,#608d56 25%); }
+.player { transition: left .55s ease, top .55s ease, background-color .2s; box-shadow: 0 2px 4px #0003; }
+.player:hover { background: #dbead6; }
+[aria-live] { color: #32643b; font-weight: 600; }
+[aria-live]:not(:empty) { padding: 9px 13px; background: #e9f1e5; border-radius: 6px; }
+[id] { scroll-margin-top: 150px; }
+:target:not(body) { outline-offset: 4px; }
+h3:target, h4:target, span:target { animation: target-flash 1.4s ease; }
+@keyframes target-flash { from { background-color: #d6e8cc; } to { background-color: transparent; } }
+.site-footer { padding: 13px 3%; background: #e5eee1; border-top: 1px solid #d7e2d3; }
+.site-footer p { margin: 0; }
+.site-footer a { font-weight: bold; }
+@media(max-width: 700px) {
+ .site-header { position: static; }
+ .site-header h1 { padding: 14px 4%; font-size: 26px; }
+ .menu { padding: 7px 3%; gap: 3px; }
+ .menu a { padding: 6px 9px; }
+ .menu a:last-child { margin-left: 0; }
+ main { padding: 16px 3%; }
+ .content-section { padding: 12px; }
+ th, td { padding: 8px; }
+ [id] { scroll-margin-top: 12px; }
+}
+@media(prefers-reduced-motion: reduce) {
+ html { scroll-behavior: auto; }
+ *, *::before, *::after { animation: none !important; transition: none !important; }
+}
